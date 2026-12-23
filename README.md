@@ -9,6 +9,34 @@
 
 ---
 
+## 仓库目录
+
+```text
+.
+├── README.md
+├── CHANGELOG.md
+├── indicators/
+│   └── kline-pattern-observer.pine
+├── docs/
+│   ├── installation.md
+│   ├── settings.md
+│   └── pattern-reference.md
+└── examples/
+    └── chart-examples.md
+```
+
+- `indicators/`：TradingView Pine Script 指标源代码。
+- `docs/`：安装、参数和形态参考文档。
+- `examples/`：经过人工核对的图表案例记录。
+- `CHANGELOG.md`：版本变化记录。
+
+## 维护约定
+
+- 稳定、可用的版本合并到 `main`；新功能和修复优先使用短期分支开发。
+- 每次发布更新时同步维护 `CHANGELOG.md`，并为正式版本创建 Git 标签。
+- 修改识别规则后，记录品种、周期、参数及历史图表验证结果。
+- 不在仓库中提交 TradingView 登录信息、访问令牌或其他账户凭据。
+
 ## 主要功能
 
 ### 1. 多类别 K 线形态识别
@@ -123,7 +151,7 @@
 
 打开下方源文件，复制完整代码：
 
-**[K线形态观察_v0.4.0-beta.pine](./K线形态观察_v0.4.0-beta.pine)**
+**[K线形态观察_v0.4.0-beta.pine](./indicators/kline-pattern-observer.pine)**
 
 ---
 
@@ -183,5 +211,5 @@
 ## 项目地址
 
 - GitHub 仓库：[li9364628-alt/gpt-](https://github.com/li9364628-alt/gpt-)
-- 当前源文件：[K线形态观察_v0.4.0-beta.pine](./K线形态观察_v0.4.0-beta.pine)
+- 当前源文件：[K线形态观察_v0.4.0-beta.pine](./indicators/kline-pattern-observer.pine)
 - 脚本语言：Pine Script v6
